@@ -19,6 +19,9 @@ Required packages:
 - pkg install openssl
 - pkg install sqlite
 
+FreeBSD and FreeBSD based operating systems have some security options that can prevent iStat Server from accessing process data.
+The settings responsible are are part of sysctl. security.bsd.see_other_uids and security.bsd.see_other_gids both need to be set to 1 (enabled) for iStat Server to be able to fetch process data.
+
 -----
 
 **Fedora 23**
