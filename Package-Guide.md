@@ -101,3 +101,11 @@ Required packages:
 - pth + pth-devel
 - sqlite + sqlite-devel
 - zlib + zlib-devel
+
+-----
+
+**OpenBSD 6.2/NetBSD 7**
+
+Required packages:
+- pkg_add autoconf
+- pkg_add automake
