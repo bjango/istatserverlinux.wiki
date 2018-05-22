@@ -8,6 +8,8 @@ Required packages:
 - pkg install automake
 - pkg install autoconf
 - pkg install gcc-c++
+- pkg install openssl
+- pkg install sqlite-3
 
 -----
 
